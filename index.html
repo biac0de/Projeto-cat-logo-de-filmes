@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Catálogo de Filmes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🎬 Catálogo de Filmes e Séries</h1>
+
+  <!-- Formulário de cadastro -->
+  <section id="form-section">
+    <h2>Cadastrar Filme</h2>
+    <form id="filmeForm">
+      <input type="text" id="nome" placeholder="Nome do filme/série" required />
+      <input type="text" id="diretor" placeholder="Diretor" required />
+      <input type="number" id="avaliacao" placeholder="Avaliação (0-10)" min="0" max="10" step="0.1" required />
+      <input type="date" id="dataLancamento" required />
+      <input type="number" id="duracao" placeholder="Duração (min)" required />
+      <label class="chk">
+        <input type="checkbox" id="streaming" />
+        Disponível em streaming?
+      </label>
+      <input type="url" id="poster" placeholder="Link do pôster (opcional)" />
+      <small class="hint">
+        
+      </small>
+      <button type="submit">Cadastrar</button>
+    </form>
+  </section>
+
+  <!-- Busca -->
+  <section id="busca">
+    <input id="pesquisa" type="text" placeholder="Pesquisar por nome..." />
+  </section>
+
+  <!-- Lista de filmes -->
+  <section id="catalogo">
+    <h2>Filmes Cadastrados</h2>
+    <div id="listaFilmes"></div>
+  </section>
+
+  <!-- Funções extras -->
+  <section id="funcoes">
+    <h2>Funções Extras</h2>
+    <button onclick="mostrarFilmesNotaMaiorQue6()">Filmes com nota > 6</button>
+    <button onclick="mostrarNomesFilmesStreaming()">Filmes em Streaming</button>
+    <button onclick="mostrarMenorDuracao()">Filme com menor duração</button>
+    <button onclick="mostrarMediaAvaliacoes()">Média das avaliações</button>
+    <div id="resultadoFuncoes"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
